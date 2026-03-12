@@ -9,7 +9,7 @@ service ProcessorService {
     @readonly
     entity Customers as projection on my.Customers;
 }
-
+annotate ProcessorService with @(requires: 'support');
 /**
  * Service used by administrators to manage customers and incidents.
  */
@@ -18,3 +18,4 @@ service AdminService {
     entity Incidents as projection on my.Incidents;
 }
 annotate ProcessorService.Incidents with @odata.draft.enabled;
+annotate AdminService with @(requires: 'admin');
