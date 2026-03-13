@@ -1,0 +1,33 @@
+{
+  "format_version": 1,
+  "imports": [
+    {
+      "target_table": "SAP_CAPIRE_INCIDENTS_INCIDENTS_CONVERSATION",
+      "source_data": {
+        "data_type": "CSV",
+        "file_name": "sap.capire.incidents-Incidents.conversation.csv",
+        "has_header": true,
+        "type_config": {
+          "delimiter": ","
+        }
+      },
+      "import_settings": {
+        "import_columns": [
+          "UP__ID",
+          "ID",
+          "TIMESTAMP",
+          "AUTHOR",
+          "MESSAGE"
+        ],
+        "include_filter": []
+      },
+      "column_mappings": {
+        "UP__ID": "up__ID",
+        "ID": "ID",
+        "TIMESTAMP": "timestamp",
+        "AUTHOR": "author",
+        "MESSAGE": "message"
+      }
+    }
+  ]
+}

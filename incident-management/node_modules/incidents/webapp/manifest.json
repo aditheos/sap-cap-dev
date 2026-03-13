@@ -24,6 +24,20 @@
           "odataVersion": "4.01"
         }
       }
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "incidents-display": {
+          "semanticObject": "incidents",
+          "action": "display",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          },
+          "title": "{{incidents-display.flpTitle}}",
+          "subTitle": "{{incidents-display.flpSubtitle}}"
+        }
+      }
     }
   },
   "sap.ui": {
@@ -152,5 +166,9 @@
     "app": {
       "enableLazyLoading": true
     }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "incidentmanagement.service"
   }
 }
