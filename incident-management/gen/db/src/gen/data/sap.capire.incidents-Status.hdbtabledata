@@ -15,16 +15,14 @@
         "import_columns": [
           "CODE",
           "DESCR",
-          "CRITICALITY",
-          "NAME"
+          "CRITICALITY"
         ],
         "include_filter": []
       },
       "column_mappings": {
         "CODE": "code",
         "DESCR": "descr",
-        "CRITICALITY": "criticality",
-        "NAME": "name"
+        "CRITICALITY": "criticality"
       }
     }
   ]

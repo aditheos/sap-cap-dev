@@ -14,15 +14,13 @@
       "import_settings": {
         "import_columns": [
           "CODE",
-          "DESCR",
-          "NAME"
+          "DESCR"
         ],
         "include_filter": []
       },
       "column_mappings": {
         "CODE": "code",
-        "DESCR": "descr",
-        "NAME": "name"
+        "DESCR": "descr"
       }
     }
   ]
